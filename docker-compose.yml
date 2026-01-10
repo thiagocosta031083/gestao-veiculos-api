@@ -1,22 +1,6 @@
 version: "3.8"
 
 services:
-  postgres:
-    image: postgres:14
-    container_name: gestao-veiculos-postgres
-    ports:
-      - "5432:5432"
-    environment:
-      POSTGRES_DB: gestao_veiculos
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: postgres
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-
-volumes:
-  postgres_data:
-
-services:
   gestao-veiculos-api:
     build: .
     container_name: gestao_veiculos_api
