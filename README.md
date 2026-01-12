@@ -74,14 +74,6 @@ gestao-veiculos-api
 
 ---
 
-
-### 📘 Documentação Swagger
-
-http://localhost:8080/swagger-ui.html
-
-
----
-
 ### 🔹 Criar veículo
 **POST** `/api/veiculos`
 
