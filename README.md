@@ -74,12 +74,6 @@ gestao-veiculos-api
 
 ---
 
-## 🔌 Endpoints Disponíveis
-
-### 📍 Base URL
-
-http://localhost:8080
-
 
 ### 📘 Documentação Swagger
 
