@@ -191,6 +191,9 @@ https://github.com/thiagocosta031083
 Este projeto foi construído com foco em **boas práticas**, **organização arquitetural** e **evolução contínua**, servindo como uma **base sólida para aplicações reais** e demonstrando **maturidade técnica para ambientes profissionais**.
 
 
+<img width="1362" height="732" alt="image" src="https://github.com/user-attachments/assets/f1d2eca6-482e-4d37-adab-8e645b7583f4" />
+
+
 
 
 
